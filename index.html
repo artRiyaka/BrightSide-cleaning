@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrightSide Cleaning — NYC's Easiest Way to Book a Clean</title>
+  <meta name="description" content="Get an instant cleaning estimate and book your home cleaning in under 5 minutes. Serving all of New York City.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="logo" data-nav="home">
+        <span class="logo-icon">☀️</span>
+        <span class="logo-text">BrightSide<span class="logo-accent">Cleaning</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#services" class="nav-link">Services</a>
+        <button class="btn btn-primary btn-sm" data-nav="estimate">Get Estimate</button>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Landing -->
+  <section class="view view-active" id="view-home">
+    <div class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <div class="hero-badge fade-up">Serving All of New York City</div>
+        <h1 class="hero-title fade-up delay-1">
+          A spotless home,<br>
+          <span class="text-gradient">booked in minutes.</span>
+        </h1>
+        <p class="hero-subtitle fade-up delay-2">
+          Get an instant estimate and schedule your cleaning in under 5 minutes.
+          Professional, insured, and trusted by NYC homeowners.
+        </p>
+        <div class="hero-actions fade-up delay-3">
+          <button class="btn btn-primary btn-lg" data-nav="estimate">
+            Get Your Free Estimate
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+          <button class="btn btn-ghost btn-lg" data-nav="estimate">See Pricing</button>
+        </div>
+        <div class="hero-stats fade-up delay-4">
+          <div class="stat">
+            <span class="stat-value">4.9★</span>
+            <span class="stat-label">Average Rating</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value">2,400+</span>
+            <span class="stat-label">Homes Cleaned</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value">&lt;5 min</span>
+            <span class="stat-label">To Book</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">Three simple steps to a cleaner home</p>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <h3>Tell Us About Your Home</h3>
+            <p>Answer a few quick questions about your rooms, cleaning type, and preferences.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <h3>Get Your Instant Estimate</h3>
+            <p>See your transparent, upfront price — no surprises, no hidden fees.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <h3>Schedule & Relax</h3>
+            <p>Pick a date and time that works for you. We handle the rest.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">Professional cleaning tailored to your needs</p>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">✨</div>
+            <h3>Standard Clean</h3>
+            <p>Regular upkeep for a consistently fresh home — dusting, vacuuming, mopping, and more.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🧹</div>
+            <h3>Deep Clean</h3>
+            <p>Top-to-bottom thorough cleaning including baseboards, fixtures, and hard-to-reach areas.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">📦</div>
+            <h3>Move-In / Move-Out</h3>
+            <p>Empty-home deep clean for moving day — every cabinet, closet, and surface.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container cta-box">
+        <h2>Ready for a brighter home?</h2>
+        <p>Get your free estimate in under 2 minutes.</p>
+        <button class="btn btn-primary btn-lg" data-nav="estimate">Start Your Estimate</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">☀️</span>
+          <span>BrightSide Cleaning</span>
+        </div>
+        <p class="footer-tagline">Professional home cleaning across New York City</p>
+        <p class="footer-copy">&copy; 2026 BrightSide Cleaning. All rights reserved.</p>
+      </div>
+    </footer>
+  </section>
+
+  <!-- Estimate Wizard -->
+  <section class="view" id="view-estimate">
+    <div class="wizard">
+      <div class="wizard-header">
+        <div class="container">
+          <button class="btn-back" id="btnBack">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            Back
+          </button>
+          <div class="wizard-progress">
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span class="progress-text" id="progressText">Step 1 of 7</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="wizard-body container">
+        <!-- Step 1: Rooms -->
+        <div class="wizard-step step-active" data-step="1">
+          <div class="step-header">
+            <h2>Which rooms need cleaning?</h2>
+            <p>Select the number of each room type in your home.</p>
+          </div>
+          <div class="room-grid" id="roomGrid"></div>
+        </div>
+
+        <!-- Step 2: Cleaning Type -->
+        <div class="wizard-step" data-step="2">
+          <div class="step-header">
+            <h2>What type of cleaning?</h2>
+            <p>Choose the service that best fits your needs.</p>
+          </div>
+          <div class="option-cards" id="cleaningTypeOptions"></div>
+        </div>
+
+        <!-- Step 3: Home Condition -->
+        <div class="wizard-step" data-step="3">
+          <div class="step-header">
+            <h2>How would you describe your home?</h2>
+            <p>This helps us allocate the right amount of time and supplies.</p>
+          </div>
+          <div class="option-cards" id="conditionOptions"></div>
+        </div>
+
+        <!-- Step 4: Add-ons -->
+        <div class="wizard-step" data-step="4">
+          <div class="step-header">
+            <h2>Any add-on services?</h2>
+            <p>Optional extras to make your clean even more thorough.</p>
+          </div>
+          <div class="addon-grid" id="addonGrid"></div>
+        </div>
+
+        <!-- Step 5: Frequency -->
+        <div class="wizard-step" data-step="5">
+          <div class="step-header">
+            <h2>How often would you like cleaning?</h2>
+            <p>Recurring plans save you up to 15%.</p>
+          </div>
+          <div class="option-cards" id="frequencyOptions"></div>
+        </div>
+
+        <!-- Step 6: Photos -->
+        <div class="wizard-step" data-step="6">
+          <div class="step-header">
+            <h2>Upload photos <span class="optional-badge">Optional</span></h2>
+            <p>Help us prepare by sharing photos of areas that need extra attention.</p>
+          </div>
+          <div class="upload-zone" id="uploadZone">
+            <input type="file" id="photoInput" accept="image/*" multiple hidden>
+            <div class="upload-placeholder" id="uploadPlaceholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+              <p>Drag & drop photos here, or <span class="upload-link">browse files</span></p>
+              <span class="upload-hint">PNG, JPG up to 5MB each</span>
+            </div>
+            <div class="photo-preview-grid" id="photoPreview"></div>
+          </div>
+        </div>
+
+        <!-- Step 7: Customer Info -->
+        <div class="wizard-step" data-step="7">
+          <div class="step-header">
+            <h2>Almost done — your details</h2>
+            <p>We'll use this to send your estimate and confirm your booking.</p>
+          </div>
+          <form class="customer-form" id="customerForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" required placeholder="Jane">
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" required placeholder="Smith">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" required placeholder="jane@example.com">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" required placeholder="(212) 555-0100">
+            </div>
+            <div class="form-group">
+              <label for="address">Street Address</label>
+              <input type="text" id="address" required placeholder="123 Broadway, Apt 4B">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="borough">Borough</label>
+                <select id="borough" required>
+                  <option value="">Select borough</option>
+                  <option value="Manhattan">Manhattan</option>
+                  <option value="Brooklyn">Brooklyn</option>
+                  <option value="Queens">Queens</option>
+                  <option value="Bronx">The Bronx</option>
+                  <option value="Staten Island">Staten Island</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="zip">ZIP Code</label>
+                <input type="text" id="zip" required placeholder="10001" pattern="[0-9]{5}">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="notes">Special Instructions <span class="optional-badge">Optional</span></label>
+              <textarea id="notes" rows="3" placeholder="Gate code, pet info, parking instructions..."></textarea>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="wizard-footer">
+        <div class="container wizard-footer-inner">
+          <div class="live-estimate" id="liveEstimate">
+            <span class="live-estimate-label">Estimated</span>
+            <span class="live-estimate-price" id="livePrice">$—</span>
+          </div>
+          <button class="btn btn-primary" id="btnNext">
+            Continue
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Estimate Result -->
+  <section class="view" id="view-result">
+    <div class="container result-container">
+      <div class="result-card fade-up">
+        <div class="result-header">
+          <div class="result-icon">✨</div>
+          <h2>Your Estimate</h2>
+          <p class="result-subtitle">Transparent pricing, no hidden fees</p>
+        </div>
+        <div class="result-price">
+          <span class="price-amount" id="resultPrice">$0</span>
+          <span class="price-frequency" id="resultFrequency">One-Time</span>
+        </div>
+        <div class="result-details" id="resultDetails"></div>
+        <div class="result-meta">
+          <div class="meta-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span>Est. <strong id="resultHours">2</strong> hours</span>
+          </div>
+          <div class="meta-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>Fully insured & bonded</span>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-lg btn-block" id="btnSchedule">
+          Schedule Your Cleaning
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn btn-ghost btn-block" data-nav="estimate" id="btnEditEstimate">Edit Estimate</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section class="view" id="view-schedule">
+    <div class="wizard">
+      <div class="wizard-header">
+        <div class="container">
+          <button class="btn-back" id="btnBackSchedule">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            Back to Estimate
+          </button>
+        </div>
+      </div>
+      <div class="container schedule-container">
+        <div class="step-header">
+          <h2>Pick a date & time</h2>
+          <p>Choose when you'd like our team to arrive.</p>
+        </div>
+
+        <div class="schedule-summary" id="scheduleSummary"></div>
+
+        <div class="schedule-section">
+          <h3>Select Date</h3>
+          <div class="date-grid" id="dateGrid"></div>
+        </div>
+
+        <div class="schedule-section">
+          <h3>Select Time Window</h3>
+          <div class="time-slots" id="timeSlots"></div>
+        </div>
+
+        <button class="btn btn-primary btn-lg btn-block" id="btnConfirm" disabled>
+          Confirm Booking
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Confirmation -->
+  <section class="view" id="view-confirmation">
+    <div class="container confirmation-container">
+      <div class="confirmation-card fade-up">
+        <div class="confirmation-check">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+        </div>
+        <h2>You're All Set!</h2>
+        <p class="confirmation-subtitle">Your cleaning has been scheduled. We'll send a confirmation to your email.</p>
+        <div class="confirmation-details" id="confirmationDetails"></div>
+        <div class="confirmation-actions">
+          <button class="btn btn-primary" data-nav="home">Back to Home</button>
+          <button class="btn btn-ghost" data-nav="estimate">Book Another Clean</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
